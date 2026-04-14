@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "225276132089",
+    "firebase_url": "https://appvideogamedb-default-rtdb.europe-west1.firebasedatabase.app",
+    "project_id": "appvideogamedb",
+    "storage_bucket": "appvideogamedb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:225276132089:android:8ce4eeedc2765cbaf24028",
+        "android_client_info": {
+          "package_name": "com.example.goodfellas"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVLRnvOZFOe5_Hdqu790gZcQgqCZmCGFE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:225276132089:android:35ce1e97e1e1e7a5f24028",
+        "android_client_info": {
+          "package_name": "com.example.goodgames"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVLRnvOZFOe5_Hdqu790gZcQgqCZmCGFE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
