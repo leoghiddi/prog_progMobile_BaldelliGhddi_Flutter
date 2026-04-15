@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:goodgames/ui_compoents/favorite_game.dart';
+import 'package:goodgames/screens/review_screen.dart';
+import 'package:goodgames/models/favorite_game.dart';
 import 'package:goodgames/services/favorite_services.dart';
 import 'package:rawg_dart_wrapper/rawg_dart_wrapper.dart';
 
@@ -119,7 +120,11 @@ class GameCard extends StatelessWidget {
                   // Pulsante Recensioni
                   InkWell(
                     onTap:(){
-                      //TODO: Implementa la navigazione alla pagina delle recensioni
+                      // Naviga alla schermata delle recensioni
+                      Navigator.push(
+                        context,
+                        MaterialPageRoute(builder: (context) => const ReviewsScreen()),
+                      );
                     },
                     borderRadius: BorderRadius.circular(24),
                     child: Container(

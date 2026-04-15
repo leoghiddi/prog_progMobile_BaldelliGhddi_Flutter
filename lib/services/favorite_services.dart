@@ -1,6 +1,6 @@
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:firebase_auth/firebase_auth.dart';
-import 'package:goodgames/ui_compoents/favorite_game.dart';
+import 'package:goodgames/models/favorite_game.dart';
 import 'package:rawg_dart_wrapper/models/game.dart';
 
 class FavoriteService {
