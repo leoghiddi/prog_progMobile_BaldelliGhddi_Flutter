@@ -1,7 +1,7 @@
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:flutter/material.dart';
 import 'package:firebase_auth/firebase_auth.dart';
-import 'package:goodgames/favorite_game.dart';
+import 'package:goodgames/ui_compoents/favorite_game.dart';
 import 'package:goodgames/screens/search_screen.dart';
 import 'package:goodgames/services/auth_service.dart';
 import 'package:goodgames/services/favorite_services.dart';

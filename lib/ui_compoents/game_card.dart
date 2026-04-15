@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:goodgames/favorite_game.dart';
+import 'package:goodgames/ui_compoents/favorite_game.dart';
 import 'package:goodgames/services/favorite_services.dart';
 import 'package:rawg_dart_wrapper/rawg_dart_wrapper.dart';
 
