@@ -7,7 +7,6 @@ class ReviewsService {
   final FirebaseFirestore firestore = FirebaseFirestore.instance;
   final FirebaseAuth auth = FirebaseAuth.instance;
 
-  // Funzione statica che può essere chiamata senza istanza
   static Future<List<Review>> getReviews(int gameId) async {
     final User? currentUser = FirebaseAuth.instance.currentUser;
     if (currentUser == null) return [];
@@ -67,30 +66,4 @@ class ReviewsService {
       print('Errore nell\'aggiunta della recensione: $e');
     }
   }
-
-  /*static Future<void> removeFavoriteGame(FavoriteGame favoriteGame) async {
-    final User? currentUser = FirebaseAuth.instance.currentUser;
-    if (currentUser == null) return;
-          .doc(newFav.id)
-          .set(newFav.toJson());
-    } catch (e) {
-      print('Errore nell\'aggiunta ai preferiti: $e');
-    }
-  }*/
-
-  /*static Future<void> removeFavoriteGame(FavoriteGame favoriteGame) async {
-    final User? currentUser = FirebaseAuth.instance.currentUser;
-    if (currentUser == null) return;
-
-    try {
-      await FirebaseFirestore.instance
-          .collection('users')
-          .doc(currentUser.uid)
-          .collection('favorites')
-          .doc(favoriteGame.id)
-          .delete();
-    } catch (e) {
-      print('Errore nella rimozione dai preferiti: $e');
-    }
-  }*/
 }
