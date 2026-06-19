@@ -1,14 +1,14 @@
 import 'package:flutter/material.dart';
 
 class ReviewCard extends StatelessWidget {
-  final String autore;
+  final String author;
   final String recensione;
   final String rating;
   final String data;
 
   const ReviewCard({
     super.key,
-    required this.autore,
+    required this.author,
     required this.recensione,
     required this.rating,
     required this.data,
@@ -28,11 +28,11 @@ class ReviewCard extends StatelessWidget {
         child: Stack(
           children: [
             // Autore
-            const Positioned(
+            Positioned(
               left: 5,
               top: 5,
               child: Text(
-                'NomeUtente:',
+                author,
                 style: TextStyle(
                   fontSize: 24,
                   fontWeight: FontWeight.bold,

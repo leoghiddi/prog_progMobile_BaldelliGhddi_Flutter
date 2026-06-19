@@ -123,7 +123,10 @@ class GameCard extends StatelessWidget {
                       // Naviga alla schermata delle recensioni
                       Navigator.push(
                         context,
-                        MaterialPageRoute(builder: (context) => const ReviewsScreen()),
+                        MaterialPageRoute(builder: (context) =>  ReviewsScreen(
+                          gameId: resolveGameId(),
+                          gameName: game?.name ?? favoriteGame?.name ?? 'Titolo sconosciuto',
+                        )),
                       );
                     },
                     borderRadius: BorderRadius.circular(24),
@@ -146,6 +149,14 @@ class GameCard extends StatelessWidget {
         ),
       ),
     );
+  }
+
+  int resolveGameId() {
+    final idValue = game?.id ?? favoriteGame?.id;
+    if (idValue is int) return idValue;
+    if (idValue is String) return int.tryParse(idValue) ?? 0;
+    if (idValue is Game) return idValue.id.toInt();
+    return 0;
   }
 
   Widget buildGameImage() {
